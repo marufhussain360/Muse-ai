@@ -3,7 +3,7 @@
   // ১) Google Apps Script Web App URL (এখানে আপনার Deploy করা URL বসান)
   //    টেলিগ্রাম বট টোকেন কখনোই এই ফাইলে বসাবেন না — সেটি থাকবে শুধু Code.gs-এ!
   // =========================================================================
-  var APPS_SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL';
+  var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzjcnVLDVyt6c9a4pH4py7Yk7N6CO_9JGRLP7Ioulbxnm5iiYPJ5nGRhTkXAS3743ta3Q/exec';
 
   // =========================================================================
   // ২) YouTube ভিডিও লিংক বা ১১ অক্ষরের ভিডিও ID এখানে পরিবর্তন করতে পারবেন
