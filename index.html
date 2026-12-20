@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="bn" translate="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muse AI — Flika Soft | গোল বলবেন, কাজ হয়ে যাবে</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/muse-app-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <div class="vw-landing">
+    <div class="ambient-light light-1"></div>
+    <div class="ambient-light light-2"></div>
+
+    <main class="app-container">
+      <!-- Topbar -->
+      <header class="landing-topbar">
+        <div class="topbar-logo">
+          <img src="assets/images/muse-app-icon.svg" width="42" height="42" alt="Muse AI" />
+        </div>
+        <div class="topbar-title">Muse AI</div>
+      </header>
+
+      <!-- Hero Section -->
+      <header class="hero-section">
+        <div class="hero-top-badge">
+          <span class="pulse-dot"></span> শুধু বলবেন...
+        </div>
+        <h1 class="hero-title">
+          <span class="text-gradient-hero">সব কাজ হয়ে যাবে!</span>
+        </h1>
+        <p class="hero-subtitle-bn">
+          আপনার পার্সোনাল AI এজেন্ট — ইমেইল গুছানো, ভিডিও ও ওয়েবসাইট তৈরি, কোড লেখা, জিপ ফাইল ও ডকুমেন্ট সবকিছু নিজেই করে দেয়।
+        </p>
+
+        <!-- Demo Video Frame (Configurable YouTube Video) -->
+        <div class="video-frame" id="videoFrame">
+          <button type="button" class="video-facade" id="videoPlayBtn" aria-label="ডেমো ভিডিও চালান">
+            <img src="assets/images/og-image.jpg" alt="Muse AI Personal Agent Demo" width="480" height="360" decoding="async" />
+            <span class="video-play"><i class="fa-solid fa-play"></i> ডেমো দেখুন</span>
+          </button>
+        </div>
+
+        <!-- Hero Feature Chips -->
+        <div class="hero-features-chips">
+          <div class="hero-chip">
+            <div class="chip-icon bg-blue"><i class="fa-solid fa-laptop-code"></i></div>
+            <span>নিজস্ব ক্লাউড Secure VM</span>
+          </div>
+          <div class="hero-chip">
+            <div class="chip-icon bg-pink"><i class="fa-solid fa-shield-halved"></i></div>
+            <span>অ্যাকশনের আগে আপনার অনুমতি</span>
+          </div>
+          <div class="hero-chip">
+            <div class="chip-icon bg-green"><i class="fa-brands fa-whatsapp"></i></div>
+            <span>WhatsApp, Web ও অ্যাপে চলে</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Section 1: Features -->
+      <div class="dynamic-header">
+        <div class="header-line flow-2"></div>
+        <div class="header-content">
+          <div class="header-icon-wrapper"><i class="fa-solid fa-bolt icon-grad-2"></i></div>
+          <span class="gradient-text-2">Muse AI কী কী করতে পারে?</span>
+        </div>
+        <div class="header-line flow-2"></div>
+      </div>
+
+      <div class="glass-list features-list">
+        <div class="list-item">
+          <div class="icon-box bg-green"><i class="fa-solid fa-cloud"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">নিজস্ব ক্লাউড কম্পিউটার (Secure VM)</div>
+            <div class="item-text-sub">পূর্ণাঙ্গ ব্রাউজারসহ আলাদা Linux VM — চাইলে যেকোনো সময় নিজেই কন্ট্রোল নিতে পারবেন</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-pink"><i class="fa-solid fa-film"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">চ্যাট থেকেই ভিডিও, কোড ও ওয়েবসাইট</div>
+            <div class="item-text-sub">প্রম্পট দিলেই দ্রুত ভিডিও জেনারেট, কোড লিখে ZIP ফাইল ও পূর্ণাঙ্গ ওয়েবসাইট তৈরি করে</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-blue"><i class="fa-solid fa-file-lines"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">ডকুমেন্ট, ইমেইল ও ক্যালেন্ডার অটোমেশন</div>
+            <div class="item-text-sub">সকল ডকুমেন্ট লেখা, ইমেইল সাজানো, ফর্ম পূরণ ও রিজার্ভেশন অটোমেটিক সম্পন্ন করে</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-teal"><i class="fa-solid fa-user-shield"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">সম্পূর্ণ নিয়ন্ত্রণ ও অডিট ট্রেইল</div>
+            <div class="item-text-sub">গুরুত্বপূর্ণ কাজের আগে আপনার অনুমতি নেয়, সব কাজের সম্পূর্ণ লগ দেখা যায়</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-indigo"><i class="fa-solid fa-bullseye"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main item-text-one-line">দীর্ঘমেয়াদী গোল ও প্রোঅ্যাক্টিভ প্ল্যান</div>
+            <div class="item-text-sub">আপনার লক্ষ্য মনে রেখে প্রজেক্ট এগিয়ে নেয় ও প্রয়োজনীয় আপডেট জানায়</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-gray"><i class="fa-solid fa-puzzle-piece"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">অ্যাপ কানেকশন ও নিজস্ব টুল তৈরি</div>
+            <div class="item-text-sub">Email, Calendar, Instagram-এ যুক্ত হয় এবং প্রয়োজনে নিজেই নতুন টুল বানায়</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Audience -->
+      <div class="dynamic-header">
+        <div class="header-line flow-1"></div>
+        <div class="header-content">
+          <div class="header-icon-wrapper"><i class="fa-solid fa-users icon-grad-1"></i></div>
+          <span class="gradient-text-1">এটা শুধু তাদের জন্য যারা</span>
+        </div>
+        <div class="header-line flow-1"></div>
+      </div>
+
+      <div class="glass-list audience-list">
+        <div class="list-item">
+          <div class="icon-box bg-blue"><i class="fa-solid fa-stopwatch"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">ব্যস্ত প্রফেশনাল — প্রতিদিন ঘণ্টার পর ঘণ্টা বাঁচাতে চান</div>
+          </div>
+          <i class="fa-solid fa-chevron-right chevron"></i>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-orange"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">উদ্যোক্তা ও ফ্রিল্যান্সার — কোড, ভিডিও ও সাইট দ্রুত বানাতে চান</div>
+          </div>
+          <i class="fa-solid fa-chevron-right chevron"></i>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-yellow"><i class="fa-solid fa-bag-shopping"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">অনলাইন শপিং, ট্রাভেল বুকিং ও ডকুমেন্টের কাজ সহজ করতে চান</div>
+          </div>
+          <i class="fa-solid fa-chevron-right chevron"></i>
+        </div>
+        <div class="list-item">
+          <div class="icon-box bg-purple"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="item-text-wrapper">
+            <div class="item-text-main">নিরাপদ ও অনুমতি-ভিত্তিক পার্সোনাল AI অ্যাসিস্ট্যান্ট চান</div>
+          </div>
+          <i class="fa-solid fa-chevron-right chevron"></i>
+        </div>
+      </div>
+
+      <!-- Section 3: Platforms -->
+      <div class="glass-list">
+        <div class="platform-grid">
+          <div class="platform-btn">
+            <img class="platform-logo" src="assets/images/google-play.webp" width="48" height="48" alt="Mobile App" decoding="async" />
+            মোবাইল অ্যাপ
+          </div>
+          <div class="platform-btn">
+            <i class="fa-solid fa-desktop"></i>
+            <span>Web, Desktop ও<br />সরাসরি WhatsApp</span>
+          </div>
+        </div>
+        <div class="platform-footer-card">
+          <div class="footer-text">
+            iOS, Android, PC ও WhatsApp-এ চ্যাট বা ভয়েস মোডে<br />যেকোনো জায়গা থেকে ব্যবহার করা যাবে
+          </div>
+          <div class="device-mini-icons">
+            <i class="fa-brands fa-apple"></i>
+            <i class="fa-brands fa-android"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Security Guarantee & Pricing (Default ৳150 selected) -->
+      <section class="pricing-section" id="pricingSection">
+        <div class="refund-card">
+          <div>
+            <div class="refund-title">১০০% নিরাপদ ও আপনার নিয়ন্ত্রণে</div>
+            <div class="refund-text">
+              প্রতিটি কাজের জন্য আলাদা <strong>Secure VM</strong> এবং<br />
+              <strong>Sentinel পারমিশন সিস্টেম</strong> — আপনার অনুমতি<br />
+              ছাড়া কোনো ইমেইল বা পেমেন্ট সম্পন্ন হবে না।
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-content">
+            <div class="pv">
+              <div class="pv-grid pv-grid-two" role="radiogroup" aria-label="প্ল্যান বাছাই">
+                <button type="button" role="radio" aria-checked="true" class="pv-card pv-monthly on" data-plan="1b" data-price="150">
+                  <span class="pv-tag">শুরু করুন</span>
+                  <span class="pv-title">১ বিলিয়ন টোকেন</span>
+                  <span class="pv-was">&nbsp;</span>
+                  <span class="pv-now">৳১৫০</span>
+                  <span class="pv-per">১B টোকেনসহ</span>
+                  <span class="pv-radio" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                </button>
+                <button type="button" role="radio" aria-checked="false" class="pv-card pv-lifetime" data-plan="5b" data-price="300">
+                  <span class="pv-tag">সেরা ডিল</span>
+                  <span class="pv-title">৫ বিলিয়ন টোকেন</span>
+                  <span class="pv-was">&nbsp;</span>
+                  <span class="pv-now">৳৩০০</span>
+                  <span class="pv-per">৫B টোকেনসহ</span>
+                  <span class="pv-radio" aria-hidden="true"></span>
+                </button>
+              </div>
+              <p class="pv-line pv-line-good" id="planHint">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> ১ বিলিয়ন টোকেনসহ মাত্র ১৫০ টাকা — প্রতিদিনের কাজের জন্য
+              </p>
+            </div>
+
+            <div class="countdown-wrapper">
+              <div class="countdown-title">
+                <i class="fa-solid fa-clock countdown-title-icon" aria-hidden="true"></i>বিশেষ অ্যাক্সেস অফার শেষ হতে বাকি:
+              </div>
+              <div class="countdown-timer">
+                <div class="time-box">
+                  <span class="time-value" id="cdDays">০২</span>
+                  <span class="time-label">দিন</span>
+                </div>
+                <div class="time-box">
+                  <span class="time-value" id="cdHours">১৪</span>
+                  <span class="time-label">ঘন্টা</span>
+                </div>
+                <div class="time-box">
+                  <span class="time-value" id="cdMins">৩৫</span>
+                  <span class="time-label">মিনিট</span>
+                </div>
+                <div class="time-box">
+                  <span class="time-value" id="cdSecs">৪৮</span>
+                  <span class="time-label">সেকেন্ড</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Payment (Only bKash, Nagad, Rocket, Upay) -->
+      <section id="vw-payment">
+        <div class="dynamic-header">
+          <div class="header-line flow-1"></div>
+          <div class="header-content">
+            <div class="header-icon-wrapper"><i class="fa-solid fa-credit-card icon-grad-3"></i></div>
+            <span class="gradient-text-3">পেমেন্ট মেথড সিলেক্ট করুন</span>
+          </div>
+          <div class="header-line flow-1"></div>
+        </div>
+
+        <div class="glass-list">
+          <div class="lead-card">
+            <div class="lead-field">
+              <input id="lead-name" class="lead-input" type="text" placeholder="আপনার নাম" autocomplete="name" maxlength="60" required />
+              <label for="lead-name">আপনার নাম <span class="lead-req">*</span></label>
+              <i class="fa-solid fa-user"></i>
+              <p class="lead-error" id="errName" style="display:none;">আপনার নাম লিখুন</p>
+            </div>
+            <div class="lead-field">
+              <input id="lead-phone" class="lead-input" type="tel" inputmode="numeric" placeholder="আপনার ফোন নাম্বার" autocomplete="tel" required />
+              <label for="lead-phone">আপনার ফোন নাম্বার <span class="lead-req">*</span></label>
+              <i class="fa-solid fa-phone"></i>
+              <p class="lead-error" id="errPhone" style="display:none;">সঠিক মোবাইল নাম্বার দিন — যেমন ০১৭XXXXXXXX</p>
+            </div>
+          </div>
+
+          <div class="pay-method-grid">
+            <button type="button" class="pay-method-card selected" data-method="bkash" style="--pm-color:#E2136E; --pm-soft:#FFF0F7;">
+              <span class="pay-method-check"><i class="fa-solid fa-check"></i></span>
+              <div class="pay-method-logo"><img src="assets/images/bkash.webp" alt="bKash" /></div>
+              <span class="pay-method-name">বিকাশ</span>
+            </button>
+            <button type="button" class="pay-method-card" data-method="nagad" style="--pm-color:#DE1E26; --pm-soft:#FFF4F0;">
+              <div class="pay-method-logo"><img src="assets/images/nagad.webp" alt="Nagad" /></div>
+              <span class="pay-method-name">নগদ</span>
+            </button>
+            <button type="button" class="pay-method-card" data-method="rocket" style="--pm-color:#8B3FA8; --pm-soft:#F8F0FF;">
+              <div class="pay-method-logo"><img src="assets/images/rocket.webp" alt="Rocket" /></div>
+              <span class="pay-method-name">রকেট</span>
+            </button>
+            <button type="button" class="pay-method-card" data-method="upay" style="--pm-color:#00529B; --pm-soft:#EEF6FF;">
+              <div class="pay-method-logo"><img src="assets/images/upay.png" alt="Upay" /></div>
+              <span class="pay-method-name">উপায়</span>
+            </button>
+          </div>
+          <button type="button" class="order-submit-btn" id="orderNowBtn">
+            <span>অর্ডার করুন</span> <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <p class="footer-consent">
+          © ২০২৬ Flika Soft • নিরাপদ ও যাচাইকৃত ডিজিটাল অ্যাক্সেস।
+        </p>
+      </footer>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <div class="sticky-cta" id="stickyCta">
+      <button type="button" class="sticky-cta-btn" id="stickyCtaBtn">
+        <span class="cta-shine"></span>
+        <span class="cta-label" id="stickyCtaLabel">অর্ডার করুন — ১৫০ টাকা</span>
+        <span class="cta-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </button>
+    </div>
+
+    <!-- Floating WhatsApp Bubble -->
+    <a class="wa-bubble on" href="https://wa.me/8801812276755" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp-এ যোগাযোগ করুন" title="WhatsApp: 01812276755">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- MFS Gateway Payment Modal -->
+    <div class="gw-overlay" id="payOverlay" style="display:none;">
+      <div class="gw-shell">
+        <div class="gw-topbar">
+          <button type="button" class="gw-icon-btn" id="gwBackBtn" title="পেছনে যান">
+            <i class="fa-solid fa-circle-chevron-left"></i>
+          </button>
+          <button type="button" class="gw-icon-btn" id="payCloseBtn" title="বন্ধ করুন">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="gw-brand-card" id="gwBrandCard">
+          <img id="gwBrandLogo" src="assets/images/bkash.webp" alt="Payment Method" />
+        </div>
+
+        <div class="gw-merchant-card">
+          <div class="gw-merchant-logo">
+            <img src="assets/images/flika-logo.jpg" alt="Flika Soft" />
+          </div>
+          <div class="gw-merchant-name">Flika Soft</div>
+        </div>
+
+        <div class="gw-amount-card">
+          <span id="gwAmountText">৳ 150</span>
+          <button type="button" class="gw-amount-copy-pill" id="gwCopyAmtTopBtn"><i class="fa-regular fa-copy"></i> কপি</button>
+        </div>
+
+        <div class="gw-colored-box" id="gwColoredBox">
+          <div class="gw-input-heading">ট্রানজেকশন আইডি দিন</div>
+          <input type="text" class="gw-trx-input" id="payTrxInput" placeholder="ট্রানজেকশন আইডি দিন" autocomplete="off" />
+          <div class="gw-trx-err" id="payModalError">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span>সঠিক ট্রানজেকশন আইডি লিখুন (কমপক্ষে ৪ অক্ষর)</span>
+          </div>
+          <ul class="gw-steps-list" id="gwStepsList"></ul>
+        </div>
+
+        <button type="button" class="gw-verify-btn" id="payVerifyBtn">ভেরিফাই</button>
+      </div>
+    </div>
+
+    <!-- Thank You & Dotted Receipt Page -->
+    <div class="ty-overlay" id="tyOverlay" style="display:none;">
+      <div class="ty-card">
+        <div class="ty-header">
+          <div class="ty-check-circle"><i class="fa-solid fa-check"></i></div>
+          <h2 class="ty-title">ধন্যবাদ! অর্ডার সফল হয়েছে</h2>
+          <p class="ty-sub">আপনার পেমেন্ট তথ্য যাচাইয়ের জন্য জমা হয়েছে</p>
+        </div>
+        <div class="ty-perforation"></div>
+        <div class="ty-body">
+          <div class="ty-merchant-row">
+            <img src="assets/images/flika-logo.jpg" alt="Flika Soft" />
+            <div>
+              <strong>Flika Soft</strong>
+              <span>Muse AI অফিসিয়াল পেমেন্ট রিসিট</span>
+            </div>
+          </div>
+
+          <div class="ty-rows">
+            <div class="ty-row"><span class="ty-row-lbl">অর্ডার আইডি</span><span class="ty-row-val" id="rcOrderId">FLK-1024</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">গ্রাহকের নাম</span><span class="ty-row-val" id="rcName">-</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">ফোন নম্বর</span><span class="ty-row-val" id="rcPhone">-</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">প্যাকেজ</span><span class="ty-row-val" id="rcPlan">১ বিলিয়ন টোকেন</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">পেমেন্ট মেথড</span><span class="ty-row-val" id="rcMethod">বিকাশ</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">ট্রানজেকশন আইডি</span><span class="ty-row-val" id="rcTrx">-</span></div>
+            <div class="ty-row"><span class="ty-row-lbl">তারিখ ও সময়</span><span class="ty-row-val" id="rcDate">-</span></div>
+          </div>
+
+          <div class="ty-amount-total">
+            <span>মোট পরিশোধ</span>
+            <strong id="rcAmount">৳১৫০</strong>
+          </div>
+
+          <button type="button" class="ty-dl-btn" id="downloadReceiptBtn">
+            <i class="fa-solid fa-download"></i> রিসিট ডাউনলোড করুন (JPG)
+          </button>
+          <button type="button" class="ty-home-btn" id="tyHomeBtn">
+            হোম পেজে ফিরে যান
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
